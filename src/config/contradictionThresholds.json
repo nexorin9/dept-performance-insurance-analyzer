@@ -1,0 +1,20 @@
+{
+  "surplusPositiveThreshold": 0,
+  "deductionHighThreshold": 5000,
+  "drugRatioThreshold": 0.3,
+  "materialRatioNormalThreshold": 0.15,
+  "cmiChangeThreshold": 0.05,
+  "bedUtilHighThreshold": 0.85,
+  "revenueLowThreshold": 50,
+  "expenseSpikeThreshold": 0.3,
+  "_description": {
+    "surplusPositiveThreshold": "结余为正阈值（万元），科室结余大于此值视为『绩效达标』",
+    "deductionHighThreshold": "大额扣款阈值（元），医保扣款大于此值视为『大额扣款』",
+    "drugRatioThreshold": "药占比超标阈值（0-1），药占比大于此值视为『超标』",
+    "materialRatioNormalThreshold": "耗材比正常上限（0-1），耗材比小于此值视为『正常偏低』",
+    "cmiChangeThreshold": "CMI变化阈值（0-1），CMI同比变化大于此值视为『显著变化』",
+    "bedUtilHighThreshold": "床位使用率高阈值（0-1），使用率大于此值视为『使用率高』",
+    "revenueLowThreshold": "单床收入低阈值（万元），单床收入小于此值视为『收入偏低』",
+    "expenseSpikeThreshold": "支出异常波动阈值（0-1），支出变化率大于此值视为『异常波动』"
+  }
+}

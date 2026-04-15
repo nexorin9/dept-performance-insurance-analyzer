@@ -1,0 +1,47 @@
+{
+  "name": "dept-performance-insurance-analyzer",
+  "version": "1.0.0",
+  "description": "科室绩效-医保联合异常检测系统：将科室绩效数据与医保扣款记录、药品耗材比进行联合建模，检测「指标达标但实际亏损」的隐性异常",
+  "main": "dist/index.js",
+  "bin": {
+    "dept-analyzer": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "package": "npm run build && node scripts/generateMockData.js",
+    "analyze": "ts-node src/cli/index.ts",
+    "report": "ts-node src/cli/index.ts report",
+    "export": "ts-node src/cli/index.ts export"
+  },
+  "keywords": [
+    "hospital",
+    "medical-insurance",
+    "performance-analysis",
+    "anomaly-detection",
+    "drg",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "csv-parse": "^5.5.3",
+    "glob": "^10.3.10",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.10.6",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
